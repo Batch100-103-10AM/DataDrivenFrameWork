@@ -17,7 +17,7 @@ public class ExecuteTestcases extends BaseClass{
 		S.Login();
 		//S.oneemployee();
 		//S.oneexcelemp();
-		//S.mulemp();
+		S.mulemp();
 	}
 	 
 }
